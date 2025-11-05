@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Pastorale des Adolescents</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#007a33",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#0f2317"
+                    },
+                    fontFamily: {
+                        display: "Plus Jakarta Sans"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+        }
+    </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-[#111418] dark:text-gray-200">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+            <div class="container mx-auto px-4">
+                <div
+                    class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 h-20">
+                    <div class="flex items-center gap-3 text-primary">
+                        <img src="/image/WhatsApp_Image_2024-03-06_à_11.25.19_daccbc0e[1].jpg" alt="Logo Pastorale" class="w-10 h-10 object-cover rounded-full">
+
+                        <h2 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-tight">
+                            Pastorale des Adolescents</h2>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-6">
+                        <a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#mission">Notre Mission</a>
+                        <a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#events">Événements</a>
+                        <a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#contact">Contact</a>
+                    </nav>
+                    <div class="relative md:hidden group">
+                        <button
+                            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-100 dark:bg-gray-800 text-[#111418] dark:text-white"
+                            id="menu-button">
+                            <span class="material-symbols-outlined group-focus-within:hidden">menu</span>
+                            <span class="material-symbols-outlined hidden group-focus-within:block">close</span>
+                        </button>
+                        <div class="absolute right-0 top-full mt-2 w-56 origin-top-right rounded-lg bg-white dark:bg-gray-800 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none hidden group-focus-within:block"
+                            id="mobile-menu">
+                            <div class="py-1">
+                                <a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700"
+                                    href="#mission">Notre Mission</a>
+                                <a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700"
+                                    href="#events">Événements</a>
+                                <a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700"
+                                    href="#contact">Contact</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow">
+            <section class="relative">
+                <div class="container mx-auto px-4">
+                    <div
+                        class="flex min-h-[calc(100vh-80px)] flex-col gap-6 items-center justify-center text-center p-4">
+                        <div class="flex flex-col gap-4">
+                            <h1
+                                class="text-4xl font-black leading-tight tracking-tighter sm:text-5xl md:text-6xl text-[#111418] dark:text-white">
+                                Pastorale des Adolescents </h1>
+                            <h2
+                                class="text-base font-normal leading-normal text-gray-600 dark:text-gray-300 sm:text-lg max-w-2xl mx-auto">
+                                Un chemin de foi, de partage et de croissance pour les jeunes, où chacun trouve sa
+                                place. </h2>
+                        </div>
+                        <div class="flex flex-wrap gap-4 justify-center mt-4">
+                            <a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]"
+                                href="#events">
+                                <span>Découvrir nos événements</span>
+                            </a>
+                            <a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-gray-200 dark:bg-gray-800 text-[#111418] dark:text-white text-base font-bold leading-normal tracking-[0.015em]"
+                                href="#mission">
+                                <span>En savoir plus</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-white dark:bg-gray-900 py-16 sm:py-24" id="mission">
+                <div class="container mx-auto px-4">
+                    <div class="flex flex-col gap-10">
+                        <div class="flex flex-col gap-4 text-center max-w-3xl mx-auto">
+                            <h2
+                                class="text-[#111418] dark:text-white tracking-tight text-3xl font-bold leading-tight sm:text-4xl">
+                                Notre Mission </h2>
+                            <p class="text-gray-600 dark:text-gray-300 text-lg font-normal leading-relaxed"> Nous
+                                accompagnons les adolescents dans leur parcours de foi, en leur offrant un espace
+                                d'écoute, de partage et de célébration pour grandir humainement et spirituellement. </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div
+                                class="flex flex-1 flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-background-light dark:bg-background-dark p-6 text-center items-center">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-2">
+                                    <span class="material-symbols-outlined text-3xl">forum</span>
+                                </div>
+                                <div class="flex flex-col gap-1">
+                                    <h3 class="text-[#111418] dark:text-white text-lg font-bold leading-tight">Écoute
+                                        &amp; Partage</h3>
+                                    <p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Un
+                                        lieu sûr pour poser des questions, partager des expériences et s'écouter
+                                        mutuellement.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-1 flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-background-light dark:bg-background-dark p-6 text-center items-center">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-2">
+                                    <span class="material-symbols-outlined text-3xl">self_improvement</span>
+                                </div>
+                                <div class="flex flex-col gap-1">
+                                    <h3 class="text-[#111418] dark:text-white text-lg font-bold leading-tight">
+                                        Croissance Spirituelle</h3>
+                                    <p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Des
+                                        temps forts pour approfondir sa foi, prier et célébrer ensemble.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-1 flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-background-light dark:bg-background-dark p-6 text-center items-center">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-2">
+                                    <span class="material-symbols-outlined text-3xl">groups</span>
+                                </div>
+                                <div class="flex flex-col gap-1">
+                                    <h3 class="text-[#111418] dark:text-white text-lg font-bold leading-tight">
+                                        Communauté &amp; Amitié</h3>
+                                    <p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">
+                                        Tisser des liens forts et durables avec d'autres jeunes qui partagent les mêmes
+                                        valeurs.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-16 sm:py-24" id="events">
+                <div class="container mx-auto px-4">
+                    <div class="flex flex-col gap-10">
+                        <div class="flex flex-col gap-4 text-center max-w-3xl mx-auto">
+                            <h2
+                                class="text-[#111418] dark:text-white tracking-tight text-3xl font-bold leading-tight sm:text-4xl">
+                                Événements à Venir </h2>
+                            <p class="text-gray-600 dark:text-gray-300 text-lg font-normal leading-relaxed">
+                                Rejoignez-nous pour nos prochains rassemblements, retraites et temps forts. </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div
+                                class="flex flex-col bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-200 dark:border-gray-800 shadow-sm">
+                                <div class="bg-center bg-no-repeat aspect-video bg-cover"
+                                    data-alt="Youth group gathered around a campfire"
+                                    style='background-image: url("/image/WhatsApp\ Image\ 2025-11-02\ à\ 09.02.22_add6e0b9.jpg");'>
+                                </div>
+                                <div class="p-6 flex flex-col flex-grow">
+                                    <p class="text-sm font-medium text-primary mb-1">23 Novembre 2025</p>
+                                    <h3 class="text-xl font-bold text-[#111418] dark:text-white mb-2">Retraite de
+                                        Toussaint</h3>
+                                    <p class="text-gray-500 dark:text-gray-400 text-sm flex-grow mb-4">Un week-end pour
+                                        se ressourcer, prier et partager en fraternité au cœur de la nature.</p>
+                                    <button
+                                        class="w-full mt-auto flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary text-sm font-bold">
+                                        <span>Plus d'infos</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-200 dark:border-gray-800 shadow-sm">
+                                <div class="bg-center bg-no-repeat aspect-video bg-cover"
+                                    data-alt="Volunteers sorting donations"
+                                    style='background-image: url("/image/WhatsApp\ Image\ 2025-11-02\ à\ 09.02.21_c9d4ebe5.jpg");'>
+                                </div>
+                                <div class="p-6 flex flex-col flex-grow">
+                                    <p class="text-sm font-medium text-primary mb-1">05 Novembre 2026</p>
+                                    <h3 class="text-xl font-bold text-[#111418] dark:text-white mb-2">Journée de Service
+                                    </h3>
+                                    <p class="text-gray-500 dark:text-gray-400 text-sm flex-grow mb-4">Mettons notre foi
+                                        en action en aidant une association locale. Une journée de service et de
+                                        partage.</p>
+                                    <button
+                                        class="w-full mt-auto flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary text-sm font-bold">
+                                        <span>Participer</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-200 dark:border-gray-800 shadow-sm">
+                                <div class="bg-center bg-no-repeat aspect-video bg-cover"
+                                    data-alt="Close-up of a guitar being played during a worship session"
+                                    style='background-image: url("/image/WhatsApp\ Image\ 2025-11-02\ à\ 09.02.21_527b7c91.jpg");'>
+                                </div>
+                                <div class="p-6 flex flex-col flex-grow">
+                                    <p class="text-sm font-medium text-primary mb-1">10 Décembre 2024</p>
+                                    <h3 class="text-xl font-bold text-[#111418] dark:text-white mb-2">Veillée de Louange
+                                    </h3>
+                                    <p class="text-gray-500 dark:text-gray-400 text-sm flex-grow mb-4">Une soirée de
+                                        musique, de prière et de témoignages pour célébrer ensemble avant les fêtes de
+                                        Noël.</p>
+                                    <button
+                                        class="w-full mt-auto flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary text-sm font-bold">
+                                        <span>Je viens</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-white dark:bg-gray-900 py-16 sm:py-24" id="contact">
+                <div class="container mx-auto px-4">
+                    <div class="max-w-3xl mx-auto text-center">
+                        <h2
+                            class="text-[#111418] dark:text-white tracking-tight text-3xl font-bold leading-tight sm:text-4xl">
+                            Contactez-nous </h2>
+                        <p class="text-gray-600 dark:text-gray-300 text-lg font-normal leading-relaxed mt-4 mb-8"> Une
+                            question ? Envie de nous rejoindre ? N'hésitez pas à nous envoyer un message. </p>
+                        <form class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-1"
+                                    for="name">Nom</label>
+                                <input
+                                    class="w-full rounded-lg border-gray-300 dark:border-gray-700 bg-background-light dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                                    id="name" type="text" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-1"
+                                    for="email">Email</label>
+                                <input
+                                    class="w-full rounded-lg border-gray-300 dark:border-gray-700 bg-background-light dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                                    id="email" type="email" />
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-1"
+                                    for="message">Message</label>
+                                <textarea
+                                    class="w-full rounded-lg border-gray-300 dark:border-gray-700 bg-background-light dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                                    id="message" rows="4"></textarea>
+                            </div>
+                            <div class="sm:col-span-2 text-center">
+                                <button
+                                    class="inline-flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-8 bg-primary text-white text-base font-bold"
+                                    type="submit">
+                                    <span>Envoyer le message</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="bg-gray-100 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+            <div class="container mx-auto px-4 py-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="text-center md:text-left">
+                        <p class="text-sm text-gray-600 dark:text-gray-400">© 2025 Pastorale des Adolescents. Tous
+                            droits réservés.</p>
+                    </div>
+                    <div class="flex items-center gap-3 text-primary">
+                       <img src="/image/WhatsApp_Image_2024-03-06_à_11.25.19_daccbc0e[1].jpg" alt="Logo Pastorale" class="w-10 h-10 object-cover rounded-full">
+
+                        <h2 class="text-[#111418] dark:text-white text-base font-bold">Pastorale des Adolescents</h2>
+                    </div>
+                    <div class="flex gap-4">
+                        <a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors"
+                            href="https://www.facebook.com/share/1SdFtcvBk6/">
+                            <svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path clip-rule="evenodd"
+                                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                    fill-rule="evenodd">
+                                </path>
+                            </svg>
+                        </a>
+                        <a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors"
+                            href="https://www.instagram.com/ppa_ste_elisabeth?igsh=cG53aTFlaGJ0ajVs">
+                            <svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.585-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.585-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.011-3.585.069-4.85c.149-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98C15.667.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>
